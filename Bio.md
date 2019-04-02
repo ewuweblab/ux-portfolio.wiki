@@ -1,3 +1,6 @@
+![P. Colin Manikoth](ux-portfolio/me.jpg)
+
+
 # 300 Word Bio
 
 
