@@ -1,4 +1,4 @@
-![P. Colin Manikoth](ux-portfolio/me.jpg)
+![P. Colin Manikoth](https://github.com/ewuweblab/ux-portfolio/blob/master/me.jpg?raw=true)
 
 
 # 300 Word Bio
