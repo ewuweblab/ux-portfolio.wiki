@@ -18,6 +18,8 @@ What is this? Why does it exist? Goals? Who are you? Bio content?
 * Dont' Design by Google? 
 
 ## Projects??
-
+* Project A
+* Project B
+* etc. 
 
 
