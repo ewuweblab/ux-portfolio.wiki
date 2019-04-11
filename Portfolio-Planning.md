@@ -1,6 +1,8 @@
 ## Overview
 
 ## Sheets
+Each Project should at minimum contain these items: 
+
 * [Meta Data](https://github.com/ewuweblab/ux-portfolio/blob/master/UX-Portfolio-1-Metadata.docx)
 * [Project Summary](https://github.com/ewuweblab/ux-portfolio/blob/master/UX-Portfolio-2-Project-Summary.docx)
 * [Project Deliverables](https://github.com/ewuweblab/ux-portfolio/blob/master/UX-Portfolio-3-Deliverables.docx?raw=true)
